@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-07T17:45:32.910Z",
+    "scrapedAt": "2026-12-08T17:21:49.258Z",
     "sourcesAttempted": 8,
     "sourcesSuccessful": 8
   },
@@ -8,9 +8,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-mexico",
-      "extractedAt": "2026-12-07T17:45:34.072Z",
+      "extractedAt": "2026-12-08T17:21:50.316Z",
       "fees": [],
-      "exchangeRate": "1 USD = 19.8390 MXN",
+      "exchangeRate": "1 USD = 19.9318 MXN",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a México",
@@ -22,7 +22,7 @@
         "La forma más barata de enviar dinero a México desde los EE. UU.",
         "La forma más rápida de enviar dinero a México desde los EE. UU.",
         "Envía dinero a México desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,801 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 307,834 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -39,8 +39,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Apple Pay",
         "Google Pay",
+        "Apple Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -49,9 +49,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-colombia",
-      "extractedAt": "2026-12-07T17:45:35.026Z",
+      "extractedAt": "2026-12-08T17:21:51.274Z",
       "fees": [],
-      "exchangeRate": "1 USD = 3,493.50 COP",
+      "exchangeRate": "1 USD = 3,497.59 COP",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a Colombia",
@@ -63,7 +63,7 @@
         "La forma más barata de enviar dinero a Colombia desde los EE. UU.",
         "La forma más rápida de enviar dinero a Colombia desde los EE. UU.",
         "Envía dinero a Colombia desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,801 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 307,830 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -80,8 +80,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Apple Pay",
         "Google Pay",
+        "Apple Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -90,7 +90,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/mexico",
-      "extractedAt": "2026-12-07T17:45:35.675Z",
+      "extractedAt": "2026-12-08T17:21:51.598Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -111,6 +111,7 @@
         "Bank deposit",
         "Cash pickup",
         "Mobile wallet",
+        "Cash pickup, bank deposit, and mobile wallet with our trusted network in Mexico. Select your preferred provider to learn more.",
         "What is the best way to send money from the United States to Mexico?",
         "How much does it cost to transfer money to Mexico?",
         "How fast can I send money from the United States to Mexico?",
@@ -120,17 +121,16 @@
         "Can I track my money transfer from the United States to Mexico?",
         "How do I receive money from Remitly in Mexico?",
         "How can I send money internationally from the United States to Mexico?",
-        "and more",
-        "Scan the code with your phone to get the app",
-        "Cash pickup, bank deposit, and mobile wallet with our trusted network in Mexico. Select your preferred provider to learn more.",
-        "©2012 - 2026 Remitly, Inc. All rights reserved"
+        "Get a special rate and no fees on your first transfer with Remitly",
+        "Any rates shown are subject to change.",
+        "Track your transfer every step of the way."
       ],
       "sourceType": "official"
     },
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/colombia",
-      "extractedAt": "2026-12-07T17:45:36.231Z",
+      "extractedAt": "2026-12-08T17:21:51.750Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -151,6 +151,7 @@
         "Bank deposit",
         "Cash pickup",
         "Mobile wallet",
+        "Cash pickup, bank deposit, mobile wallet, and more delivery options with our trusted network in Colombia. Select your preferred provider to learn more.",
         "What is the best way to send money from the United States to Colombia?",
         "How much does it cost to transfer money to Colombia?",
         "How fast can I send money from the United States to Colombia?",
@@ -160,17 +161,16 @@
         "Can I track my money transfer from the United States to Colombia?",
         "How do I receive money from Remitly in Colombia?",
         "How can I send money internationally from the United States to Colombia?",
-        "and more",
-        "Scan the code with your phone to get the app",
-        "Cash pickup, bank deposit, mobile wallet, and more delivery options with our trusted network in Colombia. Select your preferred provider to learn more.",
-        "©2012 - 2026 Remitly, Inc. All rights reserved"
+        "Get a special rate and no fees on your first transfer with Remitly",
+        "Any rates shown are subject to change.",
+        "Track your transfer every step of the way."
       ],
       "sourceType": "official"
     },
     {
       "source": "Western Union",
       "url": "https://www.westernunion.com/us/en/home.html",
-      "extractedAt": "2026-12-07T17:45:36.613Z",
+      "extractedAt": "2026-12-08T17:21:52.201Z",
       "fees": [
         "Our fees {{strikedFeeNotRed}} {{fee}}100% off100% off",
         "{{strikedFeeNotRed}} {{fee}}",
@@ -216,7 +216,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/mexico/usd/mxn",
-      "extractedAt": "2026-12-07T17:45:36.836Z",
+      "extractedAt": "2026-12-08T17:21:52.490Z",
       "providers": [
         "💸 Number of providers 15",
         "🏆 Cheapest provider (on average) MoneyGram",
@@ -266,7 +266,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/colombia/usd/cop",
-      "extractedAt": "2026-12-07T17:45:37.018Z",
+      "extractedAt": "2026-12-08T17:21:52.633Z",
       "providers": [
         "💸 Number of providers 10",
         "🏆 Most often cheapest provider Western Union",
@@ -316,7 +316,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/dominican-republic",
-      "extractedAt": "2026-12-07T17:45:37.585Z",
+      "extractedAt": "2026-12-08T17:21:52.782Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -339,6 +339,7 @@
         "Mobile wallet",
         "Home delivery",
         "Debit card deposit",
+        "Cash pickup, bank deposit, mobile wallet, and more delivery options with our trusted network in the Dominican Republic. Select your preferred provider to learn more.",
         "What is the best way to send money from the United States to the Dominican Republic?",
         "How much does it cost to transfer money to the Dominican Republic?",
         "How fast can I send money from the United States to the Dominican Republic?",
@@ -348,8 +349,7 @@
         "Can I track my money transfer from the United States to the Dominican Republic?",
         "How do I receive money from Remitly in the Dominican Republic?",
         "How can I send money internationally from the United States to the Dominican Republic?",
-        "and more",
-        "Scan the code with your phone to get the app"
+        "Get a special rate and no fees on your first transfer with Remitly"
       ],
       "sourceType": "official"
     }
