@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-08T17:21:49.258Z",
+    "scrapedAt": "2026-12-09T19:34:20.765Z",
     "sourcesAttempted": 8,
     "sourcesSuccessful": 8
   },
@@ -8,9 +8,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-mexico",
-      "extractedAt": "2026-12-08T17:21:50.316Z",
+      "extractedAt": "2026-12-09T19:34:21.992Z",
       "fees": [],
-      "exchangeRate": "1 USD = 19.9318 MXN",
+      "exchangeRate": "1 USD = 19.8301 MXN",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a México",
@@ -22,7 +22,7 @@
         "La forma más barata de enviar dinero a México desde los EE. UU.",
         "La forma más rápida de enviar dinero a México desde los EE. UU.",
         "Envía dinero a México desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,834 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 307,990 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -39,8 +39,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Google Pay",
         "Apple Pay",
+        "Google Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -49,9 +49,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-colombia",
-      "extractedAt": "2026-12-08T17:21:51.274Z",
+      "extractedAt": "2026-12-09T19:34:22.979Z",
       "fees": [],
-      "exchangeRate": "1 USD = 3,497.59 COP",
+      "exchangeRate": "1 USD = 3,506.00 COP",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a Colombia",
@@ -63,7 +63,7 @@
         "La forma más barata de enviar dinero a Colombia desde los EE. UU.",
         "La forma más rápida de enviar dinero a Colombia desde los EE. UU.",
         "Envía dinero a Colombia desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,830 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 307,990 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -80,8 +80,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Google Pay",
         "Apple Pay",
+        "Google Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -90,7 +90,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/mexico",
-      "extractedAt": "2026-12-08T17:21:51.598Z",
+      "extractedAt": "2026-12-09T19:34:23.172Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -104,7 +104,7 @@
         "Send large amounts to Mexico with ease",
         "See what our customers are saying",
         "Simplify your business payments to Mexico",
-        "Get help with sending money to Mexico from the United States",
+        "Get help with sending money from the United States to Mexico",
         "Know where your money goes",
         "Great value",
         "Delivery time guaranteed",
@@ -112,15 +112,15 @@
         "Cash pickup",
         "Mobile wallet",
         "Cash pickup, bank deposit, and mobile wallet with our trusted network in Mexico. Select your preferred provider to learn more.",
-        "What is the best way to send money from the United States to Mexico?",
+        "What are my options for sending money from the United States to Mexico?",
         "How much does it cost to transfer money to Mexico?",
-        "How fast can I send money from the United States to Mexico?",
+        "What information do I need to send money from the United States to Mexico?",
         "How can I pay for my online money transfer to Mexico from the United States?",
         "What are the sending limits to Mexico?",
-        "How do I set up my first money transfer?",
+        "How do I set up my first money transfer from the United States to Mexico?",
+        "What happens after I've sent my money transfer to Mexico?",
         "Can I track my money transfer from the United States to Mexico?",
         "How do I receive money from Remitly in Mexico?",
-        "How can I send money internationally from the United States to Mexico?",
         "Get a special rate and no fees on your first transfer with Remitly",
         "Any rates shown are subject to change.",
         "Track your transfer every step of the way."
@@ -130,7 +130,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/colombia",
-      "extractedAt": "2026-12-08T17:21:51.750Z",
+      "extractedAt": "2026-12-09T19:34:23.267Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -144,7 +144,7 @@
         "Send large amounts to Colombia with ease",
         "See what our customers are saying",
         "Simplify your business payments to Colombia",
-        "Get help with sending money to Colombia from the United States",
+        "Get help with sending money from the United States to Colombia",
         "Know where your money goes",
         "Great value",
         "Delivery time guaranteed",
@@ -152,15 +152,15 @@
         "Cash pickup",
         "Mobile wallet",
         "Cash pickup, bank deposit, mobile wallet, and more delivery options with our trusted network in Colombia. Select your preferred provider to learn more.",
-        "What is the best way to send money from the United States to Colombia?",
+        "What are my options for sending money from the United States to Colombia?",
         "How much does it cost to transfer money to Colombia?",
-        "How fast can I send money from the United States to Colombia?",
+        "What information do I need to send money from the United States to Colombia?",
         "How can I pay for my online money transfer to Colombia from the United States?",
         "What are the sending limits to Colombia?",
-        "How do I set up my first money transfer?",
+        "How do I set up my first money transfer from the United States to Colombia?",
+        "What happens after I've sent my money transfer to Colombia?",
         "Can I track my money transfer from the United States to Colombia?",
         "How do I receive money from Remitly in Colombia?",
-        "How can I send money internationally from the United States to Colombia?",
         "Get a special rate and no fees on your first transfer with Remitly",
         "Any rates shown are subject to change.",
         "Track your transfer every step of the way."
@@ -170,7 +170,7 @@
     {
       "source": "Western Union",
       "url": "https://www.westernunion.com/us/en/home.html",
-      "extractedAt": "2026-12-08T17:21:52.201Z",
+      "extractedAt": "2026-12-09T19:34:23.771Z",
       "fees": [
         "Our fees {{strikedFeeNotRed}} {{fee}}100% off100% off",
         "{{strikedFeeNotRed}} {{fee}}",
@@ -216,7 +216,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/mexico/usd/mxn",
-      "extractedAt": "2026-12-08T17:21:52.490Z",
+      "extractedAt": "2026-12-09T19:34:23.962Z",
       "providers": [
         "💸 Number of providers 15",
         "🏆 Cheapest provider (on average) MoneyGram",
@@ -266,7 +266,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/colombia/usd/cop",
-      "extractedAt": "2026-12-08T17:21:52.633Z",
+      "extractedAt": "2026-12-09T19:34:24.116Z",
       "providers": [
         "💸 Number of providers 10",
         "🏆 Most often cheapest provider Western Union",
@@ -316,7 +316,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/dominican-republic",
-      "extractedAt": "2026-12-08T17:21:52.782Z",
+      "extractedAt": "2026-12-09T19:34:24.220Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -330,7 +330,7 @@
         "Send large amounts to the Dominican Republic with ease",
         "See what our customers are saying",
         "Simplify your business payments to the Dominican Republic",
-        "Get help with sending money to the Dominican Republic from the United States",
+        "Get help with sending money from the United States to the Dominican Republic",
         "Know where your money goes",
         "Great value",
         "Delivery time guaranteed",
@@ -340,15 +340,15 @@
         "Home delivery",
         "Debit card deposit",
         "Cash pickup, bank deposit, mobile wallet, and more delivery options with our trusted network in the Dominican Republic. Select your preferred provider to learn more.",
-        "What is the best way to send money from the United States to the Dominican Republic?",
+        "What are my options for sending money from the United States to the Dominican Republic?",
         "How much does it cost to transfer money to the Dominican Republic?",
-        "How fast can I send money from the United States to the Dominican Republic?",
+        "What information do I need to send money from the United States to the Dominican Republic?",
         "How can I pay for my online money transfer to the Dominican Republic from the United States?",
         "What are the sending limits to the Dominican Republic?",
-        "How do I set up my first money transfer?",
+        "How do I set up my first money transfer from the United States to the Dominican Republic?",
+        "What happens after I've sent my money transfer to the Dominican Republic?",
         "Can I track my money transfer from the United States to the Dominican Republic?",
         "How do I receive money from Remitly in the Dominican Republic?",
-        "How can I send money internationally from the United States to the Dominican Republic?",
         "Get a special rate and no fees on your first transfer with Remitly"
       ],
       "sourceType": "official"
