@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-09T19:34:20.765Z",
+    "scrapedAt": "2026-12-10T21:32:42.125Z",
     "sourcesAttempted": 8,
     "sourcesSuccessful": 8
   },
@@ -8,9 +8,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-mexico",
-      "extractedAt": "2026-12-09T19:34:21.992Z",
+      "extractedAt": "2026-12-10T21:32:43.060Z",
       "fees": [],
-      "exchangeRate": "1 USD = 19.8301 MXN",
+      "exchangeRate": "1 USD = 20.0106 MXN",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a México",
@@ -22,7 +22,7 @@
         "La forma más barata de enviar dinero a México desde los EE. UU.",
         "La forma más rápida de enviar dinero a México desde los EE. UU.",
         "Envía dinero a México desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,990 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 308,163 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -39,8 +39,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Apple Pay",
         "Google Pay",
+        "Apple Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -49,9 +49,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-colombia",
-      "extractedAt": "2026-12-09T19:34:22.979Z",
+      "extractedAt": "2026-12-10T21:32:43.935Z",
       "fees": [],
-      "exchangeRate": "1 USD = 3,506.00 COP",
+      "exchangeRate": "1 USD = 3,543.00 COP",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a Colombia",
@@ -63,7 +63,7 @@
         "La forma más barata de enviar dinero a Colombia desde los EE. UU.",
         "La forma más rápida de enviar dinero a Colombia desde los EE. UU.",
         "Envía dinero a Colombia desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 307,990 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 308,163 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -80,8 +80,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Apple Pay",
         "Google Pay",
+        "Apple Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -90,7 +90,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/mexico",
-      "extractedAt": "2026-12-09T19:34:23.172Z",
+      "extractedAt": "2026-12-10T21:32:44.246Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -130,7 +130,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/colombia",
-      "extractedAt": "2026-12-09T19:34:23.267Z",
+      "extractedAt": "2026-12-10T21:32:44.396Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -170,7 +170,7 @@
     {
       "source": "Western Union",
       "url": "https://www.westernunion.com/us/en/home.html",
-      "extractedAt": "2026-12-09T19:34:23.771Z",
+      "extractedAt": "2026-12-10T21:32:44.711Z",
       "fees": [
         "Our fees {{strikedFeeNotRed}} {{fee}}100% off100% off",
         "{{strikedFeeNotRed}} {{fee}}",
@@ -216,17 +216,17 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/mexico/usd/mxn",
-      "extractedAt": "2026-12-09T19:34:23.962Z",
+      "extractedAt": "2026-12-10T21:32:44.974Z",
       "providers": [
         "💸 Number of providers 15",
         "🏆 Cheapest provider (on average) MoneyGram",
-        "💰 Lowest total cost (on average) -1.7%",
-        "💰 Highest total cost (on average) 12.8%",
+        "💰 Lowest total cost (on average) -1.8%",
+        "💰 Highest total cost (on average) 13.1%",
         "💸 Most transferred amount 100 USD",
         "⚡ ️Fastest transfer time In minutes",
-        "💳 Pay-in options Bank transfer, Debit card, Credit card, Cash, Direct bank payment, International bank transfer",
-        "💵 Pay-out options Card, Mobile wallet, Bank account, Cash pickup, Bank account (via international transfer), Cash delivery, payout.BILL, Airtime top-up",
-        "👍 Recommended providers MoneyGram, XE Money Transfer, Remitly, Paysend, Ria, Instarem, Wise, WorldRemit, OFX, Revolut, CurrencyFair, Xoom, Currency Solutions"
+        "💳 Pay-in options Bank transfer, Cash, Debit card, Credit card, Direct bank payment, International bank transfer",
+        "💵 Pay-out options Bank account, Cash pickup, Mobile wallet, Card, Airtime top-up, payout.BILL, Cash delivery, Bank account (via international transfer)",
+        "👍 Recommended providers Remitly, Instarem, Revolut, Paysend, MoneyGram, Ria, XE Money Transfer, OFX, Wise, Xoom, WorldRemit, CurrencyFair, Currency Solutions"
       ],
       "bestOption": "10 Best Money Transfer Services  International Money Transfers Explained    ➜   Compare Providers compare   Best Money Transfers  Top Guides  Popular Transfer Routes  Popular Transfer Destinations  Bank Reviews  Exchange Rates  SWIFT Codes  Best Money Transfers  Wise  Western Union  Remitly  WorldRemit  MoneyGram  Skrill  Paysend  Remitly vs Wise  Wise vs Western Union  XE vs Wise  Wise vs Xoom Top Guides  Cheapest ways to send money abroad  Fastest ways to send money abroad  How to send money abroad instantly  Specialist providers vs. banks  Safety when sending money abroad  All about receiving international transfers Popular Transfer Routes  Send money from the US to India  Send money from the US to Mexico  Send money from the US to the Philippines  Send money from the US to Canada  Send money from Canada to the US  Send money from Canada to Nigeria  Send money from Canada to India  Send money from the UK to India  Send money from the UAE to India  Send money from the UK to Pakistan  Send money from the UK to Nigeria  Send money from Mexico to the US  Send money from Saudi Arabia to India  Send money from USA to Colombia  Send money from Malaysia to Indonesia  Send money from the UK to the US  Send money from the US to Pakistan  Send money from the Canada to the Philippines  Send money from Canada to Pakistan  Find your countries Popular Transfer Destinations  Send money to India  Send money to Thailand  Send money to the Dominican Republic  Send money to Brazil  Send money to Russia  Send money to Ukraine  Send money to Mexico  Send money to Pakistan  Find your country Bank Reviews  Bank of America  Wells Fargo  Citibank  Capital One  HSBC  Natwest  Barclays  Lloyds Bank  BMO  Scotiabank  TD Bank Exchange Rates  USD to EUR  USD to NGN  EUR to INR  CAD to USD  USD to INR  USD to GBP  USD to CAD SWIFT Codes  Chase SWIFT  BPI SWIFT  BDO SWIFT  Metrobank SWIFT  HSBC SWIFT  Wells Fargo SWIFT  BMO SWIFT",
       "contentSummary": [
@@ -235,7 +235,7 @@
         "Monito's Recommendations for Sending Money from the USA to Mexico",
         "Top Providers For transfers from the USA to Mexico",
         "Stay on top of the market",
-        "Compare 15 providers for a 100 USD transfer from the USA to Mexico",
+        "Compare 14 providers for a 100 USD transfer from the USA to Mexico",
         "Best Ways to Send Money from the USA to Mexico",
         "Frequently Asked Questions",
         "About Money Transfers from the USA to Mexico",
@@ -266,16 +266,16 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/colombia/usd/cop",
-      "extractedAt": "2026-12-09T19:34:24.116Z",
+      "extractedAt": "2026-12-10T21:32:45.140Z",
       "providers": [
         "💸 Number of providers 10",
         "🏆 Most often cheapest provider Western Union",
-        "💰 Average Lowest Total Cost -2.9%",
-        "💰 Highest Total Cost 7.6%",
-        "👍 Recommended Providers MoneyGram, XE Money Transfer, Remitly, Paysend, Ria, Instarem, Wise, WorldRemit, Xoom",
+        "💰 Average Lowest Total Cost -3.1%",
+        "💰 Highest Total Cost 7.8%",
+        "👍 Recommended Providers Remitly, Instarem, Paysend, MoneyGram, Ria, XE Money Transfer, Wise, Xoom, WorldRemit",
         "⚡ ️Fastest Transfer Time In minutes",
-        "💳 Pay-in Options Credit card, Bank transfer, Cash, Debit card, Direct bank payment, International bank transfer",
-        "💵 Pay-out Options Cash pickup, Bank account, Mobile wallet, Card, payout.BILL, Airtime top-up, Bank account (via international transfer), Cash delivery",
+        "💳 Pay-in Options Credit card, Bank transfer, Debit card, Cash, Direct bank payment, International bank transfer",
+        "💵 Pay-out Options Bank account, Cash pickup, Mobile wallet, Card, Bank account (via international transfer), payout.BILL, Airtime top-up, Cash delivery",
         "💸 Most transferred amount 100 USD"
       ],
       "bestOption": "10 Best Money Transfer Services  International Money Transfers Explained    ➜   Compare Providers compare   Best Money Transfers  Top Guides  Popular Transfer Routes  Popular Transfer Destinations  Bank Reviews  Exchange Rates  SWIFT Codes  Best Money Transfers  Wise  Western Union  Remitly  WorldRemit  MoneyGram  Skrill  Paysend  Remitly vs Wise  Wise vs Western Union  XE vs Wise  Wise vs Xoom Top Guides  Cheapest ways to send money abroad  Fastest ways to send money abroad  How to send money abroad instantly  Specialist providers vs. banks  Safety when sending money abroad  All about receiving international transfers Popular Transfer Routes  Send money from the US to India  Send money from the US to Mexico  Send money from the US to the Philippines  Send money from the US to Canada  Send money from Canada to the US  Send money from Canada to Nigeria  Send money from Canada to India  Send money from the UK to India  Send money from the UAE to India  Send money from the UK to Pakistan  Send money from the UK to Nigeria  Send money from Mexico to the US  Send money from Saudi Arabia to India  Send money from USA to Colombia  Send money from Malaysia to Indonesia  Send money from the UK to the US  Send money from the US to Pakistan  Send money from the Canada to the Philippines  Send money from Canada to Pakistan  Find your countries Popular Transfer Destinations  Send money to India  Send money to Thailand  Send money to the Dominican Republic  Send money to Brazil  Send money to Russia  Send money to Ukraine  Send money to Mexico  Send money to Pakistan  Find your country Bank Reviews  Bank of America  Wells Fargo  Citibank  Capital One  HSBC  Natwest  Barclays  Lloyds Bank  BMO  Scotiabank  TD Bank Exchange Rates  USD to EUR  USD to NGN  EUR to INR  CAD to USD  USD to INR  USD to GBP  USD to CAD SWIFT Codes  Chase SWIFT  BPI SWIFT  BDO SWIFT  Metrobank SWIFT  HSBC SWIFT  Wells Fargo SWIFT  BMO SWIFT",
@@ -285,7 +285,7 @@
         "Monito's Recommendations for Sending Money from the USA to Colombia",
         "Top Providers For transfers from the USA to Colombia",
         "Stay on top of the market",
-        "Compare 11 providers for a 100 USD transfer from the USA to Colombia",
+        "Compare 10 providers for a 100 USD transfer from the USA to Colombia",
         "Best Ways to Send Money from the USA to Colombia",
         "About Money Transfers from the USA to Colombia",
         "Compare for your transfer amount:",
@@ -316,7 +316,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/dominican-republic",
-      "extractedAt": "2026-12-09T19:34:24.220Z",
+      "extractedAt": "2026-12-10T21:32:45.300Z",
       "fees": [],
       "features": [],
       "contentSummary": [
