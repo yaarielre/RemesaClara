@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-17T12:00:14.040Z",
+    "scrapedAt": "2026-12-18T11:42:55.864Z",
     "sourcesAttempted": 8,
     "sourcesSuccessful": 8
   },
@@ -8,9 +8,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-mexico",
-      "extractedAt": "2026-12-17T12:00:15.098Z",
+      "extractedAt": "2026-12-18T11:42:56.921Z",
       "fees": [],
-      "exchangeRate": "1 USD = 19.8855 MXN",
+      "exchangeRate": "1 USD = 19.9240 MXN",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a México",
@@ -22,7 +22,7 @@
         "La forma más barata de enviar dinero a México desde los EE. UU.",
         "La forma más rápida de enviar dinero a México desde los EE. UU.",
         "Envía dinero a México desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 308,645 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 308,716 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -39,8 +39,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Google Pay",
         "Apple Pay",
+        "Google Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -49,9 +49,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-colombia",
-      "extractedAt": "2026-12-17T12:00:16.164Z",
+      "extractedAt": "2026-12-18T11:42:57.924Z",
       "fees": [],
-      "exchangeRate": "1 USD = 3,466.97 COP",
+      "exchangeRate": "1 USD = 3,447.39 COP",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a Colombia",
@@ -63,7 +63,7 @@
         "La forma más barata de enviar dinero a Colombia desde los EE. UU.",
         "La forma más rápida de enviar dinero a Colombia desde los EE. UU.",
         "Envía dinero a Colombia desde los EE. UU. con la app de Wise",
-        "4.3 / 5 en Trustpilot de un total de 308,645 reseñas",
+        "4.3 / 5 en Trustpilot de un total de 308,670 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -90,7 +90,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/mexico",
-      "extractedAt": "2026-12-17T12:00:16.556Z",
+      "extractedAt": "2026-12-18T11:42:58.173Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -130,7 +130,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/colombia",
-      "extractedAt": "2026-12-17T12:00:16.693Z",
+      "extractedAt": "2026-12-18T11:42:58.298Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -170,7 +170,7 @@
     {
       "source": "Western Union",
       "url": "https://www.westernunion.com/us/en/home.html",
-      "extractedAt": "2026-12-17T12:00:17.137Z",
+      "extractedAt": "2026-12-18T11:42:58.722Z",
       "fees": [
         "Our fees {{strikedFeeNotRed}} {{fee}}100% off100% off",
         "{{strikedFeeNotRed}} {{fee}}",
@@ -216,7 +216,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/mexico/usd/mxn",
-      "extractedAt": "2026-12-17T12:00:17.392Z",
+      "extractedAt": "2026-12-18T11:42:58.942Z",
       "providers": [
         "💸 Number of providers 15",
         "🏆 Cheapest provider (on average) MoneyGram",
@@ -266,7 +266,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/colombia/usd/cop",
-      "extractedAt": "2026-12-17T12:00:17.556Z",
+      "extractedAt": "2026-12-18T11:42:59.129Z",
       "providers": [
         "💸 Number of providers 10",
         "🏆 Most often cheapest provider Western Union",
@@ -316,7 +316,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/dominican-republic",
-      "extractedAt": "2026-12-17T12:00:17.737Z",
+      "extractedAt": "2026-12-18T11:42:59.394Z",
       "fees": [],
       "features": [],
       "contentSummary": [
