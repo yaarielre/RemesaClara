@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-29T14:08:13.627Z",
+    "scrapedAt": "2026-12-30T13:18:26.340Z",
     "sourcesAttempted": 8,
     "sourcesSuccessful": 8
   },
@@ -8,9 +8,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-mexico",
-      "extractedAt": "2026-12-29T14:08:14.758Z",
+      "extractedAt": "2026-12-30T13:18:27.267Z",
       "fees": [],
-      "exchangeRate": "1 USD = 19.9141 MXN",
+      "exchangeRate": "1 USD = 19.9415 MXN",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a México",
@@ -22,7 +22,7 @@
         "La forma más barata de enviar dinero a México desde los EE. UU.",
         "La forma más rápida de enviar dinero a México desde los EE. UU.",
         "Envía dinero a México desde los EE. UU. con la app de Wise",
-        "4.2 / 5 en Trustpilot de un total de 309,349 reseñas",
+        "4.2 / 5 en Trustpilot de un total de 309,400 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -39,8 +39,8 @@
         "Transferencia bancaria",
         "Tarjeta de débito",
         "Tarjeta de crédito",
-        "Google Pay",
         "Apple Pay",
+        "Google Pay",
         "Cuenta bancaria local",
         "Transferencias baratas en el extranjero"
       ],
@@ -49,9 +49,9 @@
     {
       "source": "Wise",
       "url": "https://wise.com/us/send-money/send-money-to-colombia",
-      "extractedAt": "2026-12-29T14:08:15.769Z",
+      "extractedAt": "2026-12-30T13:18:28.076Z",
       "fees": [],
-      "exchangeRate": "1 USD = 3,416.88 COP",
+      "exchangeRate": "1 USD = 3,451.97 COP",
       "deliveryTime": null,
       "contentSummary": [
         "Envíos de dinero a Colombia",
@@ -63,7 +63,7 @@
         "La forma más barata de enviar dinero a Colombia desde los EE. UU.",
         "La forma más rápida de enviar dinero a Colombia desde los EE. UU.",
         "Envía dinero a Colombia desde los EE. UU. con la app de Wise",
-        "4.2 / 5 en Trustpilot de un total de 309,349 reseñas",
+        "4.2 / 5 en Trustpilot de un total de 309,387 reseñas",
         "Preguntas frecuentes",
         "Descubre dónde funciona Wise",
         "Productos",
@@ -90,7 +90,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/mexico",
-      "extractedAt": "2026-12-29T14:08:16.184Z",
+      "extractedAt": "2026-12-30T13:18:28.411Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -130,7 +130,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/colombia",
-      "extractedAt": "2026-12-29T14:08:16.339Z",
+      "extractedAt": "2026-12-30T13:18:28.569Z",
       "fees": [],
       "features": [],
       "contentSummary": [
@@ -162,15 +162,15 @@
         "Can I track my money transfer from the United States to Colombia?",
         "How do I receive money from Remitly in Colombia?",
         "Get a special rate and no fees on your first transfer with Remitly",
-        "Any rates shown are subject to change.",
-        "Track your transfer every step of the way."
+        "and more",
+        "Any rates shown are subject to change."
       ],
       "sourceType": "official"
     },
     {
       "source": "Western Union",
       "url": "https://www.westernunion.com/us/en/home.html",
-      "extractedAt": "2026-12-29T14:08:16.749Z",
+      "extractedAt": "2026-12-30T13:18:28.888Z",
       "fees": [
         "Our fees {{strikedFeeNotRed}} {{fee}}100% off100% off",
         "{{strikedFeeNotRed}} {{fee}}",
@@ -216,7 +216,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/mexico/usd/mxn",
-      "extractedAt": "2026-12-29T14:08:17.013Z",
+      "extractedAt": "2026-12-30T13:18:29.141Z",
       "providers": [
         "💸 Number of providers 15",
         "🏆 Cheapest provider (on average) MoneyGram",
@@ -266,7 +266,7 @@
     {
       "source": "Monito",
       "url": "https://www.monito.com/send-money/united-states/colombia/usd/cop",
-      "extractedAt": "2026-12-29T14:08:17.190Z",
+      "extractedAt": "2026-12-30T13:18:29.330Z",
       "providers": [
         "💸 Number of providers 10",
         "🏆 Most often cheapest provider Western Union",
@@ -316,7 +316,7 @@
     {
       "source": "Remitly",
       "url": "https://www.remitly.com/us/en/dominican-republic",
-      "extractedAt": "2026-12-29T14:08:17.356Z",
+      "extractedAt": "2026-12-30T13:18:29.725Z",
       "fees": [],
       "features": [],
       "contentSummary": [
